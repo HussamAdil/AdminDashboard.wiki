@@ -1,7 +1,8 @@
 ## About 
-Starter Admin For Laravel. This repo is based on practical web application development course on youtube. You can watch the videos on how we make this project or just git clone the project and start using. it.
-Here are the things you will learn in this series and what the repo include out of the box:
-What I learned
+
+Starter Admin For Laravel. This repo is based on practical web application development
+
+## what i learned from this project
 * How use Vue Router with Laravel
 * How to Install AdminLTE 3
 * How to Use Font Awesome 5 on Laravel
@@ -20,10 +21,11 @@ What I learned
 ## Installation
 It's just like any other Laravel project. Basically here is how you use it for yourself. (it's not completed yet)
 
- * 1. Clone the repo git clone https://github.com/Hujjat/laravStart.git
+ * 1. Clone the repo git clone https://github.com/HussamAdil/AdminDashboard.git
  * 1. cd to project folder.
  * 1. Run composer install
  * 1. Save as the .env.example to .env and set your database information
- * 1. Run php artisan key:generate to generate the app key* * 1. Run npm install
+ * 1. Run php artisan key:generate to generate the app key  
+ * Run npm install
  * 1. Run php artisan migrate
  * 1. Done !!! Enjoy Customizing and building awesome app
